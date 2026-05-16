@@ -1,121 +1,182 @@
-body{
-    padding: 0;
+/* =========================
+   RESET
+========================= */
+* {
     margin: 0;
-    font-family: 'Poppins', Arial, sans-serif;;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
     font-size: 18px;
     line-height: 1.6;
     background-color: #f4f7fa;
+    color: #000;
 }
-/* h1 & h2 */
-h1{
+
+/* =========================
+   TITRES
+========================= */
+h1 {
     text-align: center;
-    margin-top: 30px;
+    margin-top: 20px;
     color: white;
+    font-size: 28px;
 }
-h2{
+
+h2 {
     text-align: center;
+    margin-bottom: 10px;
 }
-/* header */
-header{
-    border: 2px solid rgb(8, 8, 8);
+
+/* =========================
+   HEADER + NAV
+========================= */
+header {
     background-color: rgb(56, 115, 182);
-    max-width: 50%;
+    border: 2px solid #000;
+    max-width: 900px;
     margin: 20px auto;
     border-radius: 15px;
+    padding: 15px;
+    text-align: center;
 }
 
-/* a lien */
-a{
+a {
     display: inline-block;
     text-decoration: none;
-    text-align: center;
-    margin: 40px;
-    color: #0e0d0d;
-    transition: 0.30s;
     color: white;
-}
-a:hover{
-    color: #5906b8
-
+    margin: 10px 15px;
+    transition: 0.3s;
 }
 
-/* img */
-img{
-    width: 300px;
-    height: auto;
-    max-width: 100%;
-    margin: 25px;
-    border-radius: 10px;
-    box-shadow:  5px 10px 15px black;
-    transition: 0.30s;
-}
-img:hover{
-    transform: scale(1.03);
-}
- 
-/* gallery */
-.gallery{
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-.gallery img{
-    width: 300px;
-    height: auto;
-    border-radius: 10px;
+a:hover {
+    color: #5906b8;
 }
 
-  /* service */
-#service{
+/* =========================
+   CONTENU PRINCIPAL
+========================= */
+p {
+    text-align: justify;
+    margin: 15px;
+}
+
+/* texte accueil */
+.writh {
+    text-align: center;
+    margin: 15px;
+}
+
+/* =========================
+   SECTIONS SERVICES / CONTACT
+========================= */
+#service,
+#contact {
     background-color: rgb(56, 115, 182);
     border-radius: 15px;
-    box-shadow: 15px 15px 15px black;
-    transition: 0.3s;
-    max-width: 70%;
-    margin: 30px auto;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.5);
+    max-width: 900px;
+    margin: 20px auto;
     padding: 20px;
     color: white;
-}
-#service:hover{
-    transform: scale(1.03);
-}
-/* contact */
-#contact{
-    background-color: rgb(56, 115, 182);
-    border-radius: 10px;
-    box-shadow: 10px 15px 10px black;
-    max-width: 70%;
-    margin: 25px auto;
     transition: 0.3s;
-    padding: 10px;
-    color: white;
 }
-#contact:hover{
-    transform: scale(1.03);
-}
-/* reel */
-.reel{
-    text-align: center;
-    font-size: 24px;
-    font-weight: 800;
-    text-decoration: underline;
-    margin: 30px;
-    padding: auto;
 
+#service:hover,
+#contact:hover {
+    transform: scale(1.02);
 }
-/* local */
-.local{
+
+/* =========================
+   GALERIE
+========================= */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.gallery img {
+    width: 280px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 3px 5px 10px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   TEXTES DIVERS
+========================= */
+.reel {
     text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: underline;
     margin: 20px;
 }
-/* write */
-.writh{
+
+.local {
     text-align: center;
-    margin: 20px;
+    margin: 10px;
 }
-/* paragraph */
-p{
-    text-align: justify;
-    margin: 20px;
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 22px;
+    }
+
+    header {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery img {
+        width: 90%;
+    }
+
+    #service,
+    #contact {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    p {
+        font-size: 16px;
+    }
 }
